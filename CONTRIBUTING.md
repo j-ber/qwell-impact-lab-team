@@ -1,6 +1,6 @@
 # Collaborating on the team repo
 
-This is the team's working copy of the QWELL × Claude Code Impact Lab pack. The original starter pack remains available as the `upstream` remote.
+This is the team's working copy of the QWELL × Claude Code Impact Lab pack. The original starter pack is at `https://github.com/greaterqwell/claudeimpactlabATX`.
 
 ## Suggested flow
 
@@ -15,6 +15,12 @@ Anyone can view and fork this public repository. To push branches directly, ask 
 
 ## Update from the starter pack
 
-Fetch starter changes with `git fetch upstream`. Review the changes and merge only the parts the team wants; keep the team's prototype and submission work on `origin`.
+If `git remote -v` does not show an `upstream` remote, add it once:
+
+```sh
+git remote add upstream https://github.com/greaterqwell/claudeimpactlabATX.git
+```
+
+Then use `git fetch upstream` to review starter changes. Merge only the parts the team wants; keep the team's prototype and submission work on `origin`.
 
 Follow `GUARDRAILS.md`: use fictional fixtures only, do not send messages or contact real people, keep secrets out of Git, and preserve the privacy rules.
