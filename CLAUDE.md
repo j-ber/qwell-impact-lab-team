@@ -63,6 +63,8 @@ brand/                        colors, type, voice and logos
 
 The pack's tools need Python 3.9 or newer and nothing else.
 
+For a complete local validation run, use `./scripts/verify.sh` from the repo root. It saves per-check logs and a summary under `.evidence/run.*`; see `docs/harness.md` for coverage and limits.
+
 ```
 python tools/generate_data.py   # rebuild every data file; the output is identical every run
 python tools/check_data.py      # check the data is intact and fake-only (exit code 0 = pass)
