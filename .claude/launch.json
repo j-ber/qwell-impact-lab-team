@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mock-api",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["mock-api/server.py"],
+      "port": 8787
+    },
+    {
+      "name": "track1-data-api",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "app.api", "--reload"],
+      "port": 8788
+    }
+  ]
+}
