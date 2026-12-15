@@ -8,3 +8,6 @@ venv/
 .evidence/
 .DS_Store
 Thumbs.db
+
+# Local stores for the Track 1 prototype (identity vault, ops record, dev keys)
+.local/
